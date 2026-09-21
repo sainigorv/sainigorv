@@ -1,6 +1,6 @@
 ![MasterHead](https://animafoundation.in/wp-content/uploads/2021/03/website.gif)
 <h1 align="center">Hi 👋, I'm Gourav</h1>
-<h3 align="center">Web Developer | Data Science & AI Enthusiast | Building Intelligent, Data-Driven Solutions | Artificial Intelligence & Machine Learning</h3>
+<h3 align="center">Data Science & AI Enthusiast | Building Intelligent, Data-Driven Solutions | Artificial Intelligence & Machine Learning | Web Developer</h3>
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/926537/screenshots/4502924/python-2.gif")>
 
 
