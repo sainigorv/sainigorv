@@ -6,7 +6,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sainigorv&label=Profile%20views&color=0e75b6&style=flat" alt="sainigorv" /> </p>
 
-<p align="left"> <a href="https://twitter.com/sainigorv341" target="blank"><img src="https://img.shields.io/twitter/follow/sainigorv341?logo=twitter&style=for-the-badge" alt="sainigorv341" /></a> </p>
+<p align="left"> <a href="https://www.instagram.com/sainigorv341/" target="blank"><img src="https://img.shields.io/twitter/follow/sainigorv341?logo=twitter&style=for-the-badge" alt="sainigorv341" /></a> </p>
 
 - 🌱 I’m currently learning **Artificial Intelligence & Machine Learning**
 
