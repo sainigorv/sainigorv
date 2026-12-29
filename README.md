@@ -1,37 +1,34 @@
-# Gourav
+![Gourav Saini · MSc Data Science, University of Liverpool · Zachary’s Karate Club network](assets/karate-network.svg)
 
-**MSc Data Science · University of Liverpool**  
-Liverpool, UK · [LinkedIn](https://www.linkedin.com/in/gourav-2288a6258/) · [Email](mailto:sainigorv341@gmail.com)
+I’m based in Liverpool and looking for a **graduate data analyst role in the UK**. I use SQL and Python to investigate business questions, from why sales fell to which customers a retention team could contact first.
 
-I’m looking for a graduate data analyst role in the UK. My first projects were web apps. These days I use Python to explore questions about networks, places and prediction.
+[LinkedIn](https://www.linkedin.com/in/gourav-2288a6258/) · [Email](mailto:sainigorv341@gmail.com) · [All repositories](https://github.com/sainigorv?tab=repositories)
 
-## Which person matters most in a network?
+## Selected projects
 
-For my MSc dissertation, I built a Python app to compare how different methods rank people in a network. Someone with many direct connections can rank highly by degree, while someone with just a few connections can sit on the shortest paths between groups.
+| Project | Finding | Explore |
+| --- | --- | --- |
+| **[New Wheels sales](https://github.com/sainigorv/new-wheels-sql-analysis)** | Orders fell **36%** from Q1 to Q4. Of the 199 orders placed in Q4, 176 took more than 90 days to ship. | [SQL](https://github.com/sainigorv/new-wheels-sql-analysis/blob/main/sql/analysis.sql) · [Report](https://github.com/sainigorv/new-wheels-sql-analysis/blob/main/report/New-Wheels.pdf) |
+| **[Telecom customer churn](https://github.com/sainigorv/telecom-customer-churn)** | The 281 highest risk scores identified **187 of 374** churners in the test set. A random list of that size would find about 75 on average. | [Notebook](https://github.com/sainigorv/telecom-customer-churn/blob/main/analysis.ipynb) · [Report](https://github.com/sainigorv/telecom-customer-churn/blob/main/results/Telecom-Churn.pdf) |
+| **[Social network analysis](https://github.com/sainigorv/social-network-analysis)** | In the network above, member 33 had the most connections. Member 0 linked more people through shortest paths. My **MSc dissertation** app compares four ways to rank members. | [App code](https://github.com/sainigorv/social-network-analysis/blob/main/app.py) · [Validation](https://github.com/sainigorv/social-network-analysis/blob/main/results/algorithm_validation.csv) |
+| **[Industrial incident NLP](https://github.com/sainigorv/industrial-safety-nlp)** | In a follow-up to our **Group 8 capstone**, a text classifier achieved 71.5% accuracy yet missed all 38 Level IV and V incidents. | [Evaluation](https://github.com/sainigorv/industrial-safety-nlp/blob/main/evaluate.py) · [Report](https://github.com/sainigorv/industrial-safety-nlp/blob/main/results/Incident-NLP-Review.pdf) |
 
-The app lets you compare **degree, betweenness, closeness and PageRank** on the same network. I used NetworkX to work with example networks and added support for CSV files.
+## Tools I use
 
-[Explore the Social Network Analysis project on GitHub](https://github.com/sainigorv/social-network-analysis)
+**SQL** · MySQL, joins, common table expressions and window functions  
+**Python** · pandas, NumPy, scikit-learn and NetworkX  
+**Visualisation** · Matplotlib, Streamlit and Jupyter
 
-## Why did sales fall at New Wheels?
-
-I used SQL to analyse 1,000 vehicle orders from a Great Learning case study. Orders fell from 310 in Q1 to 199 in Q4. Of those 199 orders, 176 took more than 90 days to ship. I also checked how the discount units affected the revenue calculation.
-
-[Explore the SQL and results](https://github.com/sainigorv/new-wheels-sql-analysis) · [Read the one-page report](https://github.com/sainigorv/new-wheels-sql-analysis/blob/main/report/New-Wheels.pdf)
-
-## What did the incident classifier miss?
-
-For our Great Learning capstone, I worked with Group 8 on preparing incident descriptions, training classifiers and reporting results. A separate text-only evaluation of 418 incidents shows why accuracy can be misleading. The model classified 71.5% of recorded severity levels correctly but missed all 38 Level IV and V cases.
-
-[Explore the NLP evaluation](https://github.com/sainigorv/industrial-safety-nlp) · [See the errors by severity level](https://github.com/sainigorv/industrial-safety-nlp/blob/main/results/Incident-NLP-Review.pdf)
-
-## Other university projects
+<details>
+<summary>Other university and web projects</summary>
 
 | Question | How I approached it |
 | --- | --- |
 | Where do similar Airbnb prices cluster in the San Francisco Bay Area? | I mapped listing prices alongside census data and tested for spatial autocorrelation. |
 | How accurately can we predict concrete strength? | I compared prediction methods using 1,030 observations covering mix ingredients, curing age and measured strength. |
 
-## Earlier web development
+**Earlier web development**
 
 [TextUtils](https://github.com/sainigorv/TextUtils-React) is a React app for editing text. [DareDragon](https://github.com/sainigorv/DareDragon-Game) is a JavaScript game where the player helps a wolf escape a dragon.
+
+</details>
