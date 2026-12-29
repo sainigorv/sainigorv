@@ -11,6 +11,8 @@ For my MSc dissertation, I built a Python app to compare how different methods r
 
 The app lets you compare **degree, betweenness, closeness and PageRank** on the same network. I used NetworkX to work with example networks and added support for CSV files.
 
+[Explore the Social Network Analysis project on GitHub](https://github.com/sainigorv/social-network-analysis)
+
 ## Other university projects
 
 | Question | How I approached it |
