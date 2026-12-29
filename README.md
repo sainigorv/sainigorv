@@ -1,30 +1,23 @@
-![MasterHead](https://animafoundation.in/wp-content/uploads/2021/03/website.gif)
-<h1 align="center">Hi 👋, I'm Gourav</h1>
-<h3 align="center">Data Science & AI Enthusiast | Building Intelligent, Data-Driven Solutions | Artificial Intelligence & Machine Learning | Web Developer</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/926537/screenshots/4502924/python-2.gif")>
+# Gourav
 
+**MSc Data Science · University of Liverpool**  
+Liverpool, UK · [LinkedIn](https://www.linkedin.com/in/gourav-2288a6258/) · [Email](mailto:sainigorv341@gmail.com)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sainigorv&label=Profile%20views&color=0e75b6&style=flat" alt="sainigorv" /> </p>
+I’m looking for a graduate data analyst role in the UK. My first projects were web apps. These days I use Python to explore questions about networks, places and prediction.
 
-<p align="left"> <a href="https://www.instagram.com/sainigorv341/" target="blank"><img src="https://img.shields.io/twitter/follow/sainigorv341?logo=twitter&style=for-the-badge" alt="sainigorv341" /></a> </p>
+## Which person matters most in a network?
 
-- 🌱 I’m currently learning **Artificial Intelligence & Machine Learning**
+For my MSc dissertation, I built a Python app to compare how different methods rank people in a network. Someone with many direct connections can rank highly by degree, while someone with just a few connections can sit on the shortest paths between groups.
 
-- 📫 How to reach me **sainigorv341@gmail.com**
+The app lets you compare **degree, betweenness, closeness and PageRank** on the same network. I used NetworkX to work with example networks and added support for CSV files.
 
-- ⚡ Fun fact **I am funny**
+## Other university projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/sainigorv341" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sainigorv341" height="30" width="40" /></a>
-<a href="https://www.instagram.com/sainigorv341/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sainigorv__341" height="30" width="40" /></a>
-</p>
+| Question | How I approached it |
+| --- | --- |
+| Where do similar Airbnb prices cluster in the San Francisco Bay Area? | I mapped listing prices alongside census data and tested for spatial autocorrelation. |
+| How accurately can we predict concrete strength? | I compared prediction methods using 1,030 observations covering mix ingredients, curing age and measured strength. |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
+## Earlier web development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sainigorv&show_icons=true&locale=en&layout=compact" alt="sainigorv" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sainigorv&show_icons=true&locale=en" alt="sainigorv" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sainigorv&" alt="sainigorv" /></p>
+[TextUtils](https://github.com/sainigorv/TextUtils-React) is a React app for editing text. [DareDragon](https://github.com/sainigorv/DareDragon-Game) is a JavaScript game where the player helps a wolf escape a dragon.
