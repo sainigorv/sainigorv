@@ -13,6 +13,12 @@ The app lets you compare **degree, betweenness, closeness and PageRank** on the 
 
 [Explore the Social Network Analysis project on GitHub](https://github.com/sainigorv/social-network-analysis)
 
+## Why did sales fall at New Wheels?
+
+I used SQL to analyse 1,000 vehicle orders from a Great Learning case study. Orders fell from 310 in Q1 to 199 in Q4. Of those 199 orders, 176 took more than 90 days to ship. I also checked how the discount units affected the revenue calculation.
+
+[Explore the SQL and results](https://github.com/sainigorv/new-wheels-sql-analysis) · [Read the one-page report](https://github.com/sainigorv/new-wheels-sql-analysis/blob/main/report/New-Wheels.pdf)
+
 ## Other university projects
 
 | Question | How I approached it |
