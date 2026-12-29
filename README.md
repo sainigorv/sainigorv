@@ -19,6 +19,12 @@ I used SQL to analyse 1,000 vehicle orders from a Great Learning case study. Ord
 
 [Explore the SQL and results](https://github.com/sainigorv/new-wheels-sql-analysis) · [Read the one-page report](https://github.com/sainigorv/new-wheels-sql-analysis/blob/main/report/New-Wheels.pdf)
 
+## What did the incident classifier miss?
+
+For our Great Learning capstone, I worked with Group 8 on preparing incident descriptions, training classifiers and reporting results. A separate text-only evaluation of 418 incidents shows why accuracy can be misleading. The model classified 71.5% of recorded severity levels correctly but missed all 38 Level IV and V cases.
+
+[Explore the NLP evaluation](https://github.com/sainigorv/industrial-safety-nlp) · [See the errors by severity level](https://github.com/sainigorv/industrial-safety-nlp/blob/main/results/Incident-NLP-Review.pdf)
+
 ## Other university projects
 
 | Question | How I approached it |
